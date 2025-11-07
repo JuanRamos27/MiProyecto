@@ -1,0 +1,127 @@
+:root{
+    --blanco: #ffffff;
+    --oscuro: #212121;
+    --primario:#8E44AD;
+    --secundario:#E67E22;
+    --gris:#757575;
+}
+
+html{
+    font-size: 62.5%;
+    box-sizing: border-box;
+}
+*, *::before, *after {
+    box-sizing: inherit;
+}
+
+body{
+    font-size: 16px;
+    font-family: "Edu AU VIC WA NT Pre", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  background-image: linear-gradient(to top, #DFE9F3 0%, var(--blanco) 100%);
+}
+.sombra{
+    -webkit-box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+-moz-box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+background-color: var(--blanco);
+padding: 2rem;
+border-radius: 1 rem;
+}
+h1{
+font-size: 3.8rem;
+}
+h2{
+    font-size: 2.8rem;
+}
+h3{
+    font-size: 1.8rem;
+}
+h1,h2,h3{
+    text-align: center;
+}
+.Titulo {
+  font-family: "Edu AU VIC WA NT Pre", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+.Titulo samp{
+    font-size: 2rem;
+}
+.contenedor{
+    max-width: 120rem;
+    margin: 0 auto;
+    align-items: center;
+}
+.boton{
+    background-color: var(--secundario);
+    color: var(--blanco);
+    padding: 1rem 3 rem;
+    margin-top: 1rem;
+    font-size: 2rem;
+    text-decoration: none;
+    
+    font-weight: bold;
+    border-radius:.5rem ;
+    width: 50%;
+    text-align: center;
+}
+@media (min-width: 768px){
+    .boton{
+        width: auto;
+    }
+}
+.nav-bg{
+    background-color: var(--secundario);
+
+}
+.navegacion-principal {
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    }
+    @media (min-width: 768px){
+        .navegacion-principal{
+            flex-direction: row;
+        }
+    }
+.navegacion-principal a{
+color: var(--blanco);
+text-decoration: none;
+padding: 1rem;
+}
+.navegacion-principal a:hover{
+    background-color: var(--primario);
+    color: #000;
+} 
+.hero{
+    background-image: url(png-clipart-musician-concert-music-video-music-festival-others-people-stage.png);
+    background-repeat: no-repeat;
+    background-size:cover ;
+    height: 410px;
+    padding: 20px;
+    margin-bottom: 2rem;
+}
+.contenido-hero{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--blanco);
+    }
+
+    .contenido-hero h2,
+    .contenido-hero p{
+        color: var(--blanco);
+    } 
+    @media (min-width: 768px){
+    .servicios {
+        display: grid;
+        grid-template-columns: 33.3% 33.3% 33.3%;
+        column-gap: 2rem;
+   
+    }}
